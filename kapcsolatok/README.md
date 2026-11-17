@@ -1,6 +1,6 @@
 # Kapcsolati lista
 
-Frissítve: 2026. november 11. • 24 ellenőrzött név és nyilvános e-mail-cím.
+Frissítve: 2026. november 17. • 28 név és nyilvános e-mail-cím. A négy új cég adatait 2026. november 17-én ellenőriztük; a korábbi ellenőrzések dátumát a CSV tartalmazza.
 
 A [cegek.csv](cegek.csv) Excelben és más táblázatkezelőben is megnyitható (UTF-8, pontosvesszővel elválasztva). A részletes fájl az oldal és a megkeresés állapotát, a mappanevet és az ellenőrzés dátumát is tartalmazza.
 
@@ -30,6 +30,11 @@ A [cegek.csv](cegek.csv) Excelben és más táblázatkezelőben is megnyitható 
 | Micsko Building Home Kft. | micskofedor99@gmail.com | [Nyilvános adatlap](https://onlinecegbazis.hu/ceg/micsko-building-home-kft) |
 | Nagy Zoltán – Árnyékolástechnika | mento.zolinagy@gmail.com | [Nyilvános adatlap](https://onlinecegbazis.hu/ceg/nagy-zoltan-arnyekolastechnika) |
 | Napkelte Vendégház – Mogyoróska | napkelte.vendeghaz@gmail.com | [Nyilvános adatlap](https://onlinecegbazis.hu/ceg/napkelte-vendeghaz-mogyoroska) |
+
+| Eliezer Trans Kft. | trans.eliezer@gmail.com | [Nyilvános forrás](https://onlinecegbazis.hu/cegek?county=Budapest&page=2) |
+| Falcon Wood Bútor Kft. | solymosidodi@gmail.com | [Nyilvános forrás](https://onlinecegbazis.hu/cegek?service=12) |
+| Echo Vill Kft. | echovill.kft@gmail.com | [Nyilvános forrás](https://onlinecegbazis.hu/ceg/echo-vill-kft) |
+| ALPIN TECH BAU Bt. | nagyhaju7@gmail.com | [Nyilvános forrás](https://onlinecegbazis.hu/cegek?service=7) |
 
 ## Még ellenőrizendő korábbi minták
 
