@@ -1,6 +1,6 @@
 # Kapcsolati lista
 
-Frissítve: 2026. november 17. • 28 név és nyilvános e-mail-cím. A négy új cég adatait 2026. november 17-én ellenőriztük; a korábbi ellenőrzések dátumát a CSV tartalmazza.
+Frissítve: 2026. december 17. • 29 név és nyilvános e-mail-cím. A Barkácskuckó adatait 2026. december 17-én ellenőriztük; a korábbi ellenőrzések dátumát a CSV tartalmazza.
 
 A [cegek.csv](cegek.csv) Excelben és más táblázatkezelőben is megnyitható (UTF-8, pontosvesszővel elválasztva). A részletes fájl az oldal és a megkeresés állapotát, a mappanevet és az ellenőrzés dátumát is tartalmazza.
 
@@ -36,6 +36,8 @@ A [cegek.csv](cegek.csv) Excelben és más táblázatkezelőben is megnyitható 
 | Echo Vill Kft. | echovill.kft@gmail.com | [Nyilvános forrás](https://onlinecegbazis.hu/ceg/echo-vill-kft) |
 | ALPIN TECH BAU Bt. | nagyhaju7@gmail.com | [Nyilvános forrás](https://onlinecegbazis.hu/cegek?service=7) |
 
+| Barkácskuckó | aniko_balint@freemail.hu | [Nyilvános forrás](https://onlinecegbazis.hu/ceg/barkacskucko) |
+
 ## Még ellenőrizendő korábbi minták
 
 - Pinte Zoltán Autószerelő (`pintezoltan`): a kapcsolati adat nyilvános eredeti forrását még vissza kell keresni.
@@ -46,7 +48,7 @@ Ezekhez nem került ellenőrizetlen vagy kitalált e-mail a listába. A meglév�
 
 ## Munkamenet
 
-- A „tovább” parancs jelentése: az aktuális jóváhagyott bemutató feltöltése a GitHubra, majd a következő megfelelő cég privát Sites-bemutatójának elkészítése.
+- A „tovább” parancs jelentése: az aktuális jóváhagyott bemutató feltöltése a GitHubra, majd a következő megfelelő cég helyi előnézetének elkészítése.
 - Minden cég saját mappába kerül. A meglévő mintákat meg kell őrizni; új cég előtt a repó és a Sites-projektek ellenőrzése kötelező.
 - Minden új céget fel kell venni ebbe a listába, a nyilvános forrással és az ellenőrzés dátumával együtt.
 - Az e-mail-cím meglétét nyilvános forrásban kell ellenőrizni; saját honlapot külön kereséssel kell keresni. A honlap hiánya nem igazolható teljes bizonyossággal.
