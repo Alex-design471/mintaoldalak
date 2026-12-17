@@ -1,6 +1,6 @@
 # Kapcsolati lista
 
-Frissítve: 2026. december 17. • 31 név és nyilvános e-mail-cím. A Barkácskuckó, a Domokos Kötélgyártó és a Dortbau adatait 2026. december 17-én ellenőriztük; a korábbi ellenőrzések dátumát a CSV tartalmazza.
+Frissítve: 2026. december 17. • 32 név és nyilvános e-mail-cím. A Barkácskuckó, a Domokos Kötélgyártó, a Dortbau és a Gyuszkó Autó adatait 2026. december 17-én ellenőriztük; a korábbi ellenőrzések dátumát a CSV tartalmazza.
 
 A [cegek.csv](cegek.csv) Excelben és más táblázatkezelőben is megnyitható (UTF-8, pontosvesszővel elválasztva). A részletes fájl az oldal és a megkeresés állapotát, a mappanevet és az ellenőrzés dátumát is tartalmazza.
 
@@ -41,6 +41,8 @@ A [cegek.csv](cegek.csv) Excelben és más táblázatkezelőben is megnyitható 
 | Domokos Kötélgyártó | dosankotel@gmail.com | [Nyilvános forrás](https://onlinecegbazis.hu/ceg/domokos-kotelgyarto) |
 
 | Dortbau Bt. | dortbau@freemail.hu | [Nyilvános forrás](https://onlinecegbazis.hu/ceg/dortbau-bt) |
+
+| Gyuszkó Autó Kft. | gyuszkoautokft@gmail.com | [Nyilvános forrás](https://szakmaicegkalauz.hu/index.php/auto/karosszeria-javitas/549-gyuszko-auto-kft) |
 
 ## Még ellenőrizendő korábbi minták
 
